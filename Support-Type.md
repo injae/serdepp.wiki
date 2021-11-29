@@ -1,5 +1,5 @@
 - literal (```int, float, ...```)
-- struct 
+- struct, class
 - pointer (```std::shared_ptr<T>, std::unique_ptr<T>, *T```)
 - enum (```enum class, enum```)
 - string (```std::string```)
