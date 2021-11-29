@@ -10,4 +10,4 @@
 
 ## String
 - fmt
-- serde_sstream (default string converter)
+- ostream
