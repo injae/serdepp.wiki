@@ -1,0 +1,11 @@
+- literal (```int, float, ...```)
+- struct 
+- pointer (```std::shared_ptr<T>, std::unique_ptr<T>, *T```)
+- enum (```enum class, enum```)
+- string (```std::string```)
+- variant (```std::variant<T, ...>```)
+- optional (```std::optional<T>```)
+- sequence (```std::vector<T>, std::list<T>, ...```)
+   - need ```Container.begin(), Container.end()```
+- map (```std::map<K,V>, std::unordered_map<K,V>, ...```)
+   - need ```Container::key_type, Container::mapped_type, Container[Container::key_type]```
